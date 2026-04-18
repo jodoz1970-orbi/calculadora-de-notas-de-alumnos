@@ -100,12 +100,12 @@
                 
                 // ARREGLO: para guardar las notas de cada alumno
                 const notas = [];
-                const cantidadNotas = pedirDato(¿Cuántas notas tiene ${nombre}?, "numero");
+                 const cantidadNotas = pedirDato(`¿Cuántas notas tiene ${nombre}?`, "numero");
                 if (cantidadNotas === null) break;
                 
                 // BUCLE: for para pedir cada nota
                 for (let i = 1; i <= cantidadNotas; i++) {
-                    const nota = pedirDato(Ingresa la nota ${i} de ${nombre}:, "numero");
+                    const nota = pedirDato(`Ingresa la nota ${i} de ${nombre}:`, "numero");
                     if (nota === null) return;
                     notas.push(nota); // Manipulación de arreglo: push
                 }
