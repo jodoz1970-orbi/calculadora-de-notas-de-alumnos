@@ -73,12 +73,12 @@
         // BUCLE: for...of para recorrer el arreglo de objetos
         let sumaPromedios = 0;
         for (const alumno of alumnos) {
-            console.log(- ${alumno.nombre}: ${alumno.promedio.toFixed(1)} | ${alumno.estado});
+            console.log(`- ${alumno.nombre}: ${alumno.promedio.toFixed(1)} | ${alumno.estado}`);
             sumaPromedios = Operaciones.sumar(sumaPromedios, alumno.promedio);
         }
         
         const promedioCurso = Operaciones.dividir(sumaPromedios, alumnos.length);
-        console.log(\nPromedio general del curso: ${promedioCurso.toFixed(2)});
+       console.log(`\nPromedio general del curso: ${promedioCurso.toFixed(2)}`);
     }
 
     // 5. FUNCIÓN PRINCIPAL: MANEJA TODO EL FLUJO
